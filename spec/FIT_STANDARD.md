@@ -210,12 +210,12 @@ A common convention for grouping laps into workouts and splits is expected in a 
 | StrokeDriveTime | 1 | UINT16 | 1 | ms | Duration of drive phase | 300-600 ms |
 | DragFactor | 2 | UINT16 | 1 | | Resistance setting (ergometer) | Device-specific |
 | StrokeRecoveryTime | 3 | UINT16 | 1 | ms | Duration of recovery phase | 500-1500 ms |
+| TimestampMs | 4 | UINT32 | 1000 | s | Time since start of session (as in `elapsed time`), with millisecond precission | 0-86400 s |
 | AverageDriveForce | 6 | UINT16 | 10 | N | Average force during drive phase | 200-600 N |
 | PeakDriveForce | 7 | UINT16 | 10 | N | Peak force during drive phase | 400-1200 N |
 | AverageBoatSpeed | 8 | UINT16 | 100 | m/s | Average boat speed during stroke | 3-6 m/s |
 | StrokeWork | 19 | UINT16 | 1 | J | Work done over full stroke cycle | 100-500 J |
 | StrokeState | 96 | UINT8 | 1 | | Phase of the stroke at record time | See StrokeState values below |
-| TimestampMs | 97 | UINT16 | 1 | ms | Milliseconds past the whole second in the record's native `timestamp` | 0-999 ms |
 
 **Notes:**
 
